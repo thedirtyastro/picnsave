@@ -1,6 +1,6 @@
-# Pixora
+# PicnSave
 
-A Manifest V3 Chrome extension that displays a glass-style download control when you hover over an image-like element.
+A Manifest V3 Chrome extension, previously called Pixora, that displays a glass-style download control when you hover over an image-like element.
 
 ## Features
 
@@ -16,12 +16,21 @@ A Manifest V3 Chrome extension that displays a glass-style download control when
 
 ## Install locally
 
-1. Extract the ZIP.
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/thedirtyastro/picnsave.git
+   ```
+
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode**.
 4. Select **Load unpacked**.
-5. Choose the `pixora` folder.
+5. Choose the `picnsave` folder.
 6. Visit a normal website and hover over an image.
+
+## Settings
+
+The settings page lets you turn detection of CSS backgrounds, SVGs and video posters on or off, and choose whether the button shows the file name.
 
 ## Project files
 
@@ -43,7 +52,6 @@ A Manifest V3 Chrome extension that displays a glass-style download control when
 
 ## Before publishing
 
-- Create PNG icons at `icons/icon16.png`, `icons/icon32.png`, `icons/icon48.png`, and `icons/icon128.png`.
 - Review the permissions and privacy disclosures for the Chrome Web Store listing.
 - Test on sites with regular images, lazy loading, CSS backgrounds, SVG, and responsive images.
 - Consider narrowing host access or offering optional site access before public release.
@@ -51,3 +59,7 @@ A Manifest V3 Chrome extension that displays a glass-style download control when
 ## Privacy
 
 The extension does not send image URLs or browsing activity to an external server. Downloads are initiated locally through Chrome's Downloads API.
+
+## Related
+
+Website: [picnsave-website.vercel.app](https://picnsave-website.vercel.app)
